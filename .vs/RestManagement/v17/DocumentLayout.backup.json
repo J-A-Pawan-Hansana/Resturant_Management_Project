@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pawan\\source\\repos\\RestManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|c:\\users\\pawan\\source\\repos\\restmanagement\\restmanagement\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\cashierform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\cashierform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\todform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\todform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\orderlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\orderlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\orderlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\orderlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\orderlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\orderlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\orderitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\orderitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\todcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\todcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\todcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\todcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\todform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\todform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\staffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\staffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\staffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\staffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\menuform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\menuform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|C:\\Users\\pawan\\source\\repos\\RestManagement\\restmanagement\\dashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20A36628-682B-4515-A491-DB01CC901821}|RestManagement\\RestManagement.csproj|solutionrelative:restmanagement\\dashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CashierForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\CashierForm.Designer.cs",
+              "RelativeDocumentMoniker": "RestManagement\\CashierForm.Designer.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\CashierForm.Designer.cs",
+              "RelativeToolTip": "RestManagement\\CashierForm.Designer.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:33:20.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TODCard.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODCard.cs",
+              "RelativeDocumentMoniker": "RestManagement\\TODCard.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODCard.cs",
+              "RelativeToolTip": "RestManagement\\TODCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:12:19.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TODCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODCard.cs",
+              "RelativeDocumentMoniker": "RestManagement\\TODCard.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODCard.cs [Design]",
+              "RelativeToolTip": "RestManagement\\TODCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:12:16.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TODForm.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\TODForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODForm.cs",
+              "RelativeToolTip": "RestManagement\\TODForm.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:10:48.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CashierForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\CashierForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\CashierForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\CashierForm.cs [Design]",
+              "RelativeToolTip": "RestManagement\\CashierForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:09:10.882Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CashierForm.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\CashierForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\CashierForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\CashierForm.cs",
+              "RelativeToolTip": "RestManagement\\CashierForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T10:22:19.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderItemControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderItemControl.cs",
+              "RelativeDocumentMoniker": "RestManagement\\OrderItemControl.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderItemControl.cs [Design]",
+              "RelativeToolTip": "RestManagement\\OrderItemControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:13:00.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderListForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\OrderListForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderListForm.cs [Design]",
+              "RelativeToolTip": "RestManagement\\OrderListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:13:01.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderListForm.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderListForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\OrderListForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderListForm.cs",
+              "RelativeToolTip": "RestManagement\\OrderListForm.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:13:09.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderListForm.Designer.cs",
+              "RelativeDocumentMoniker": "RestManagement\\OrderListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\OrderListForm.Designer.cs",
+              "RelativeToolTip": "RestManagement\\OrderListForm.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:17:42.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TODForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\TODForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\TODForm.cs [Design]",
+              "RelativeToolTip": "RestManagement\\TODForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:10:43.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StaffForm.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\StaffForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\StaffForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\StaffForm.cs",
+              "RelativeToolTip": "RestManagement\\StaffForm.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:08:51.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StaffForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\StaffForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\StaffForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\StaffForm.cs [Design]",
+              "RelativeToolTip": "RestManagement\\StaffForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:08:45.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MenuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\MenuForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\MenuForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\MenuForm.cs [Design]",
+              "RelativeToolTip": "RestManagement\\MenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T10:11:27.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MenuForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\MenuForm.Designer.cs",
+              "RelativeDocumentMoniker": "RestManagement\\MenuForm.Designer.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\MenuForm.Designer.cs",
+              "RelativeToolTip": "RestManagement\\MenuForm.Designer.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAQwMkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T10:09:19.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\MenuForm.cs",
+              "RelativeDocumentMoniker": "RestManagement\\MenuForm.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\MenuForm.cs",
+              "RelativeToolTip": "RestManagement\\MenuForm.cs",
+              "ViewState": "AgIAADgBAAAAAAAAAAAgwLsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:29:26.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "dashbord.cs",
+              "DocumentMoniker": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\dashbord.cs",
+              "RelativeDocumentMoniker": "RestManagement\\dashbord.cs",
+              "ToolTip": "C:\\Users\\pawan\\source\\repos\\RestManagement\\RestManagement\\dashbord.cs",
+              "RelativeToolTip": "RestManagement\\dashbord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T11:38:14.352Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
